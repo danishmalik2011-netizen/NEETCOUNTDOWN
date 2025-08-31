@@ -1,0 +1,22 @@
+{
+  "name": "NEET 2026 Countdown",
+  "short_name": "NEET Countdown",
+  "description": "Live countdown to NEET 2026 examination",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1e293b",
+  "theme_color": "#2563eb",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTAwIiBmaWxsPSIjMjU2M2ViIi8+CjxwYXRoIGQ9Ik0yNTYgMTI4QzIzNi44MzIgMTI4IDIyMCAxNDEuODMyIDIyMCAxNjBWMjU2TDE3NiAyOTZWMzIwSDMzNlYyOTZMMjkyIDI1NlYxNjBDMjkyIDE0MS44MzIgMjc1LjE2OCAxMjggMjU2IDEyOFoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPg==",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgdmlld0JveD0iMCAwIDUxMiA1MTIiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxyZWN0IHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiByeD0iMTAwIiBmaWxsPSIjMjU2M2ViIi8+CjxwYXRoIGQ9Ik0yNTYgMTI4QzIzNi44MzIgMTI4IDIyMCAxNDEuODMyIDIyMCAxNjBWMjU2TDE3NiAyOTZWMzIwSDMzNlYyOTZMMjkyIDI1NlYxNjBDMjkyIDE0MS44MzIgMjc1LjE2OCAxMjggMjU2IDEyOFoiIGZpbGw9IndoaXRlIi8+Cjwvc3ZnPg==",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
